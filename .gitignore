@@ -39,3 +39,15 @@ yarn-error.log*
 # typescript
 *.tsbuildinfo
 next-env.d.ts
+
+# Auto-added by upload script
+node_modules/
+venv/
+.venv/
+*.db
+__pycache__/
+dist/
+build/
+*.zip
+*.exe
+chrome-temp/
